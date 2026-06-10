@@ -15,7 +15,7 @@ export default function Footer({ locale, dict }: FooterProps) {
     <footer className="bg-carbon text-white">
       <div className="container-page grid gap-10 py-12 md:grid-cols-3">
         <div>
-          <Logo light />
+          <Logo />
           <p className="mt-4 text-sm leading-relaxed text-white/70">{dict.footer.tagline}</p>
           <div className="mt-4 flex gap-3">
             <a href={site.social.facebook} target="_blank" rel="noreferrer" aria-label="Facebook"

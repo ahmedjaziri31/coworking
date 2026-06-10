@@ -21,11 +21,13 @@ export async function generateMetadata({
         title: "سبايس 3 | فضاء عمل مشترك في جربة",
         description:
           "فضاء عمل مشترك في جربة: فضاء مفتوح، قاعة اجتماعات، مكاتب خاصة وفناء خارجي. احجز مكانك.",
+        icons: { icon: "/logo.png", apple: "/logo.png" },
       }
     : {
         title: "Space 3 | Coworking Space à Djerba",
         description:
           "Coworking space à Djerba : open space, salle de réunion, bureaux privés et patio extérieur. Réservez votre place.",
+        icons: { icon: "/logo.png", apple: "/logo.png" },
       };
 }
 

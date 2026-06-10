@@ -6,6 +6,7 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import type { Locale } from "@/lib/i18n";
 import type { Dict } from "@/messages";
+import { site } from "@/config/site";
 import Logo from "./Logo";
 
 interface HeaderProps {
@@ -30,7 +31,7 @@ export default function Header({ locale, nav }: HeaderProps) {
   return (
     <header className="sticky top-0 z-50 border-b border-gray-100 bg-white/90 backdrop-blur">
       <div className="container-page flex h-16 items-center justify-between">
-        <Link href={`/${locale}`} aria-label="Space 3">
+        <Link href={`/${locale}`} aria-label={site.name}>
           <Logo />
         </Link>
 
