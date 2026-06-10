@@ -2,8 +2,6 @@ import Image from "next/image";
 import { site } from "@/config/site";
 
 interface LogoProps {
-  /** Kept for footer usage on dark backgrounds — logo has a built-in white background. */
-  light?: boolean;
   className?: string;
 }
 
